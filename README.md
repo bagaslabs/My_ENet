@@ -1,6 +1,6 @@
 # My_ENet
 
-My_ENet packages the `enet_1` implementation as a small reusable library. Its ENet wire behavior is kept from that source; the build layout and the SOCKS5 configuration helper are additive.
+My_ENet packages the `growtopia enet` implementation as a small reusable library. Its ENet wire behavior is kept from that source; the build layout and the SOCKS5 configuration helper are additive.
 
 ## Build
 
