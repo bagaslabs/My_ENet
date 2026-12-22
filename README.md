@@ -65,7 +65,3 @@ enet_host_set_socks5_proxy(host, proxyHost, proxyPort, nullptr, nullptr);
 ```
 
 When authentication is used, pass both username and password. The strings passed to the SOCKS5 helper must remain valid until the host is destroyed. SOCKS5 authentication does not encrypt the TCP control connection.
-
-## Wire compatibility
-
-This library preserves the `enet_1` packet implementation. The helper only fills the SOCKS5 proxy fields already used by that implementation. ENet options such as checksum and compression remain controlled by the application, so set them to match the working client configuration.
